@@ -1,0 +1,13 @@
+{
+    "display_name": "Qwen3-TTS Stream",
+    "loading_order": 11,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "WorkBuddy",
+    "version": "1.0.1",
+    "homePage": "https://github.com/weiye258/qwen-tts",
+    "hooks": {
+        "activate": "init"
+    }
+}
